@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Tracker MVP - Mini App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app-container">
+    <h1>Task Tracker MVP</h1>
+    <p class="subtitle">Outcome School - Week 6 Session 2</p>
+
+    <div class="input-group">
+      <input 
+        type="text" 
+        id="taskInput" 
+        placeholder="Type a task and press Enter..." 
+        autocomplete="off" 
+      />
+      <button id="addBtn">Add Task</button>
+    </div>
+
+    <p id="feedbackMsg" class="feedback-msg"></p>
+
+    <div class="stats-bar">
+      <span>Total Tasks: <strong id="totalCount">0</strong></span>
+      <span>Completed: <strong id="completedCount">0</strong></span>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <button id="resetBtn" class="reset-btn">Clear All Tasks</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
