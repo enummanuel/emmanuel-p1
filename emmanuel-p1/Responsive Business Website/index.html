@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Business Website</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav>
+      <div class="logo"><i class="fa-solid fa-layer-group"></i> BusinessName</div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <h1>Empowering Digital Growth</h1>
+    <p>We deliver top-tier mobile development, consulting, and digital solutions for your business.</p>
+    <a href="#services" class="btn">Explore Services</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We are dedicated professionals delivering clean, modern, and high-performance digital experiences tailored to your brand goals.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      
+      <div class="card">
+        <div class="icon-box"><i class="fa-solid fa-code"></i></div>
+        <h3>Mobile Development</h3>
+        <p>Custom mobile app development tailored for seamless user experiences on iOS and Android.</p>
+        <button class="more-btn">MORE</button>
+      </div>
+
+      <div class="card">
+        <div class="icon-box"><i class="fa-solid fa-cubes"></i></div>
+        <h3>Mobility Services</h3>
+        <p>End-to-end enterprise mobility solutions to streamline business workflows and productivity.</p>
+        <button class="more-btn">MORE</button>
+      </div>
+
+      <div class="card">
+        <div class="icon-box"><i class="fa-solid fa-users-gear"></i></div>
+        <h3>Software Consulting</h3>
+        <p>Expert software architecture guidance, technical advising, and modern technology strategy.</p>
+        <button class="more-btn">MORE</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Get in touch with us today to start your next project.</p>
+  </section>
+
+  <!-- Trigger Button -->
+<button id="openModalBtn">Open Modal</button>
+
+<!-- Modal Container -->
+<div id="modalOverlay" class="modal-overlay">
+  <div class="modal-content">
+    <span id="closeModalBtn" class="close-btn">&times;</span>
+    <h2>Modal Title</h2>
+    <p>This is your popup content! You can put text, forms, or buttons inside here.</p>
+    <button class="btn-primary" onclick="closeModal()">Got it!</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
